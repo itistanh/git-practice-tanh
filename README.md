@@ -13,4 +13,3 @@ ok
 Hello World =))) 
 MUC TIEU HOC TAP
 
-lỗi 
