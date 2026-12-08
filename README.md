@@ -12,4 +12,5 @@ ok
 
 Hello World =))) 
 MUC TIEU HOC TAP
-
+thu nhat la so 1
+thu hai la so 2
